@@ -35,7 +35,7 @@ root@thierry:~# _
 + building  AI-powered products: RAG, agents, computer vision
 # lab       Bun + Elysia + TypeScript, just because I can
 # studying  AI, Deep Learning, Statistics, System Design
-- bugs      it works on my machine. that's not a fix, that's a confession.
+- bugs      none. only undocumented features.
 ```
 
 <br />
