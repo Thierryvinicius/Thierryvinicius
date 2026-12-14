@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="174" viewBox="0 0 640 174" role="img" aria-label="boot log">
+<style>
+text{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:14px}
+.l{opacity:0;animation:in .3s ease forwards}
+@keyframes in{to{opacity:1}}
+</style>
+<rect width="640" height="174" rx="8" fill="#000000" stroke="#21262d"/>
+<text class="l" style="animation-delay:0.00s" x="20" y="32" xml:space="preserve"><tspan fill="#6E7681">[</tspan><tspan fill="#00FF41" font-weight="700">  OK  </tspan><tspan fill="#6E7681">]</tspan><tspan fill="#C9D1D9"> Started fullstack.service</tspan></text>
+<text class="l" style="animation-delay:0.35s" x="20" y="56" xml:space="preserve"><tspan fill="#6E7681">[</tspan><tspan fill="#00FF41" font-weight="700">  OK  </tspan><tspan fill="#6E7681">]</tspan><tspan fill="#C9D1D9"> Loaded module: python, typescript, sql, cypher</tspan></text>
+<text class="l" style="animation-delay:0.70s" x="20" y="80" xml:space="preserve"><tspan fill="#6E7681">[</tspan><tspan fill="#00FF41" font-weight="700">  OK  </tspan><tspan fill="#6E7681">]</tspan><tspan fill="#C9D1D9"> Mounted /dev/ideas at /home/thierry</tspan></text>
+<text class="l" style="animation-delay:1.05s" x="20" y="104" xml:space="preserve"><tspan fill="#6E7681">[</tspan><tspan fill="#00FF41" font-weight="700">  OK  </tspan><tspan fill="#6E7681">]</tspan><tspan fill="#C9D1D9"> Reached target: ai-engineering.target</tspan></text>
+<text class="l" style="animation-delay:1.40s" x="20" y="128" xml:space="preserve"><tspan fill="#6E7681">[</tspan><tspan fill="#FFA500" font-weight="700"> WARN </tspan><tspan fill="#6E7681">]</tspan><tspan fill="#C9D1D9"> coffee.service running low</tspan></text>
+<text class="l" style="animation-delay:1.75s" x="20" y="152" xml:space="preserve"><tspan fill="#6E7681">[</tspan><tspan fill="#FF3B3B" font-weight="700"> FAIL </tspan><tspan fill="#6E7681">]</tspan><tspan fill="#C9D1D9"> sleep.service: unit not found</tspan></text>
+</svg>
