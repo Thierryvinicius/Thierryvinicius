@@ -52,8 +52,8 @@ root@thierry:~# _
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Thierryvinicius&show_icons=true&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&ring_color=00FF41&rank_icon=github" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thierryvinicius&layout=compact&hide_border=true&bg_color=000000&title_color=00FF41&text_color=C9D1D9&langs_count=6" alt="top languages" />
+<img width="437" height="245" src="https://github-readme-stats.vercel.app/api?username=Thierryvinicius&show_icons=true&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&ring_color=00FF41&rank_icon=github&line_height=33&card_width=437" alt="stats" />
+<img width="437" height="245" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thierryvinicius&layout=normal&langs_count=6&hide_border=true&bg_color=000000&title_color=00FF41&text_color=C9D1D9&card_width=437" alt="top languages" />
 
 <img src="https://streak-stats.demolab.com?user=Thierryvinicius&hide_border=true&background=000000&stroke=00FF41&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=6E7681" alt="streak" />
 
