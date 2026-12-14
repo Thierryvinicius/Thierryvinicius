@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:0A2E14,100:00FF41&height=140&section=header&text=thierry%40localhost&fontColor=00FF41&fontSize=38&fontAlign=50&fontAlignY=42&animation=fadeIn" width="100%" alt="" />
 
 <a href="https://github.com/Thierryvinicius">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=00FF41&background=000000&center=true&vCenter=true&width=640&height=48&lines=%3E+Hello%2C+friend.;%3E+AI%2FML+Engineer.;%3E+Building+some+cool+ideas.;%3E+Control+is+an+illusion.+Logs+are+not.;%3E+Wake+up%2C+Neo..." alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=00FF41&background=000000&center=true&vCenter=true&width=640&height=48&lines=%3E+Hello%2C+friend.;%3E+Fullstack+%26+AI%2FML+Engineer.;%3E+Building+some+cool+ideas.;%3E+Control+is+an+illusion.+Logs+are+not.;%3E+Wake+up%2C+Neo..." alt="typing" />
 </a>
 
 </div>
@@ -16,7 +16,7 @@
 root@thierry:~# cat /etc/profile.d/thierry.conf
 
 NAME      = Thierry Lima
-ROLE      = AI/ML Engineer
+ROLE      = Fullstack & AI/ML Engineer
 LOCATION  = Campo Grande, MS, BR  (UTC-4)
 STACK     = Python | FastAPI | TypeScript | PyTorch | PostgreSQL | Neo4j
 EDITOR    = whatever compiles
