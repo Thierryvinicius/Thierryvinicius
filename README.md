@@ -21,7 +21,7 @@ LOCATION  = Campo Grande, MS, BR  (UTC-4)
 STACK     = Python | FastAPI | TypeScript | PyTorch | PostgreSQL | Neo4j
 EDITOR    = whatever compiles
 STATUS    = online, caffeinated, shipping
-MOTTO     = "Any sufficiently advanced bug is indistinguishable from a feature."
+MOTTO     = "It works on my machine. xD"
 
 root@thierry:~# _
 ```
