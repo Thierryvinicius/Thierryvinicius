@@ -11,6 +11,15 @@
 <br />
 
 ```console
+[  OK  ] Started fullstack.service
+[  OK  ] Loaded module: python, typescript, sql, cypher
+[  OK  ] Mounted /dev/ideas at /home/thierry
+[  OK  ] Reached target: ai-engineering.target
+[ WARN ] coffee.service running low
+[ FAIL ] sleep.service: unit not found
+```
+
+```console
 root@thierry:~# cat /etc/profile.d/thierry.conf
 
 NAME      = Thierry Lima
